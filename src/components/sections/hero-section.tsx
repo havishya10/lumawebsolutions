@@ -32,14 +32,14 @@ export function HeroSection() {
 
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       <motion.div
         className="absolute inset-0 z-0"
         animate={{ 
-          background: `radial-gradient(circle at center, hsl(${bgHue}, 50%, 20%) 0%, hsl(0, 0%, 0%) 70%)`
+          background: `radial-gradient(circle at center, hsl(${bgHue}, 50%, 10%) 0%, transparent 70%)`
         }}
         transition={{ duration: 3, ease: "easeInOut" }}
-        style={{ opacity: 0.15 }}
+        style={{ opacity: 0.25 }}
       />
       <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent z-0" />
       

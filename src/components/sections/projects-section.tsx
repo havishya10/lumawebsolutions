@@ -39,7 +39,7 @@ const overlayVariants = {
 
 export function ProjectsSection() {
   return (
-    <section id="projects" className="py-20 md:py-32 bg-card/20">
+    <section className="py-20 md:py-32">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto">
           <motion.h2 
@@ -71,7 +71,7 @@ export function ProjectsSection() {
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.5, delay: index * 0.15 }}
             >
-              <Card className="overflow-hidden rounded-lg group">
+              <Card className="overflow-hidden rounded-lg group bg-card/50 border-border/50">
                 <motion.div className="relative" whileHover="visible" initial="hidden">
                   <Image
                     src={project.image}
